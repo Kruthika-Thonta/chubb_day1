@@ -1,16 +1,10 @@
-Version:1.0.0
+Insurance Management System
+Release Version : 1.0
 
 
-Features Added:
-Feature Claims 
-Feature premium 
+Features :
+Claim Management
+premium Management
+Policy Management
 
-Added Feature Policy 
-Updated Feature Policy and succesfully resolved merge conflicts.
-
-
-Files Included :
-claim.txt
-customer.txt
-policy.txt
-README.txt
+Release Status : Ready for Production.
