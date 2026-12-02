@@ -1,0 +1,16 @@
+Version:1.0.0
+
+
+Features Added:
+Feature Claims 
+Feature premium 
+
+Added Feature Policy 
+Updated Feature Policy and succesfully resolved merge conflicts.
+
+
+Files Included :
+claim.txt
+customer.txt
+policy.txt
+README.txt
